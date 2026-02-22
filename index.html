@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kwiaciarnia "W bukiet cięte" - Wersja demonstracyjna</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Fonty: Cormorant Garamond (Elegancja) + Montserrat (Nowoczesność) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;600&display=swap" 
+    rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- 1. NAGŁÓWEK -->
+    <header class="main-header">
+        <div class="container">
+                    <!-- Pudełko na logo (Wszystko razem) -->
+                <div class="logo-container">
+                    <img src="img/logo.png" alt="Kwiaciarnia W Bukiet Cięte" class="logo-img">
+                </div>
+            <nav>
+                <ul>
+                    <li><a href="#o-mnie">O nas</a></li>
+                    <li><a href="#oferta">Oferta</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#kontakt" class="btn-nav">Zadzwoń i zamów</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. HERO (Zdjęcie główne) -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <p class="subtitle">ŚWIEŻE KWIATY I DEKORACJE W ELBLĄGU</p>
+                <h1>Tworzymy wyjątkowe bukiety.<br>Kompozycje kwiatowe na każdą okazję.</h1>
+                <a href="#oferta" class="btn-gold">Zobacz ofertę</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. O MNIE (Budowanie autorytetu) -->
+    <section id="o-mnie" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>O Kwiaciarni</h2>
+                    <p>Jesteśmy lokalną kwiaciarnią z tradycjami. <p>Kochamy kwiaty i dbamy o to, by zawsze były świeże.</p></p>
+                    <p>Doradzimy w wyborze idealnej kompozycji.</p>
+                    <p>Zapraszamy do naszego świata pełnego kolorów i zapachów!</p>
+                    <div class="achievements">
+                        <div><span>10+</span>Lat tradycji</div>
+                        <div><span>1000+</span>Bukietów</div>
+                        
+                    </div>
+                </div>
+                <!-- Tu wstawimy zdjęcie Pani Pauliny lub ładne zdjęcie ze stocka -->
+                <div class="about-image">
+                    <img src="img/kwiaciarnia.jpg" alt="Kwiaciarnia Elbląg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- 3b. GALERIA (Efekty zabiegów) -->
+<section id="galeria" class="gallery-section">
+    <div class="container">
+        <h2>Nasze realizacje</h2>
+        <div class="gallery-grid">
+            
+            
+            <div class="gallery-item">
+                <img src="img/kwiaty1.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/kwiaty2.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/kwiaty3.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/kwiaty4.jpg" alt="">
+            </div>
+            <div class="gallery-item">
+                <img src="img/kwiaty5.jpg" alt="">
+            </div>
+            <div class="gallery-item">
+                <img src="img/kwiaty6.jpg" alt="">
+            </div>
+            
+        </div>
+        <!-- Przycisk do Facebooka -->
+        <div class="cta-center">
+            <a href="https://www.facebook.com/profile.php?id=100095445048442" target="_blank" class="btn-gold-outline">Zobacz więcej na Facebooku</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- 4. OFERTA (Zaktualizowana) -->
+<section id="oferta" class="services-section">
+    <div class="container">
+        <h2>Oferta</h2>
+        <div class="services-grid">
+            
+    <!-- 1. Bukiety -->
+<div class="service-card">
+    <i data-lucide="gift" class="service-icon"></i>
+    <h3>Kwiaty Cięte</h3>
+    <p>Świeże bukiety na urodziny, imieniny i rocznice. Duży wybór kwiatów sezonowych.</p>
+</div>
+
+<!-- 2. Doniczkowe -->
+<div class="service-card">
+    <i data-lucide="sprout" class="service-icon"></i>
+    <h3>Kwiaty Doniczkowe</h3>
+    <p>Rośliny zielone i kwitnące. Piękna ozdoba Twojego domu lub biura.</p>
+</div>
+
+<!-- 3. Ślubne (Wiązanki) -->
+<div class="service-card">
+    <i data-lucide="heart" class="service-icon"></i>
+    <h3>Wiązanki Ślubne</h3>
+    <p>Wymarzony bukiet Panny Młodej, butonierki i korsarze. Indywidualne projekty.</p>
+</div>
+
+<!-- 4. Kościół -->
+<div class="service-card">
+    <i data-lucide="church" class="service-icon"></i> <!-- Ikona Kościoła (jeśli jest) lub 'home' -->
+    <h3>Dekoracje Kościołów</h3>
+    <p>Oprawa florystyczna ślubów i komunii. Dekoracja ołtarza, ławek i wejścia.</p>
+</div>
+
+<!-- 5. Auto -->
+<div class="service-card">
+    <i data-lucide="car" class="service-icon"></i>
+    <h3>Dekoracja Auta</h3>
+    <p>Eleganckie przystrojenie samochodu do ślubu. Girlandy, kompozycje na maskę.</p>
+</div>
+
+<!-- 6. Pogrzebowe -->
+<div class="service-card">
+    <i data-lucide="flower" class="service-icon"></i>
+    <h3>Florystyka Pogrzebowa</h3>
+    <p>Wieńce, wiązanki na floretach, dekoracje urny. Z dowozem na cmentarz.</p>
+</div>
+</div>
+        </div>
+    </section>
+
+    <!-- 6. OPINIE KLIENTEK -->
+<section class="reviews-section">
+    <div class="container">
+        <h2>Opinie klientów</h2>
+        <div class="reviews-grid">
+            
+            <!-- Opinia 1 -->
+            <div class="review-card">
+                <div class="stars">
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                </div>
+                <p>"Zamawiałam bukiet ślubny i dekorację samochodu. 
+                    Kwiaty były przepiękne i świeże, wytrzymały całą noc zabawy! 
+                    Pani florystka idealnie zrozumiała moją wizję."</p>
+                <span class="client-name">- Karolina P.</span>
+            </div>
+
+            <!-- Opinia 2 -->
+            <div class="review-card">
+                <div class="stars">
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                </div>
+                <p>"Najpiękniejsze bukiety w Elblągu. 
+                    Zawsze świeże kwiaty i oryginalne kompozycje, a nie 'gotowce z marketu'. 
+                    Żona była zachwycona!"</p>
+                <span class="client-name">- Michał W.</span>
+            </div>
+
+            <!-- Opinia 3 -->
+            <div class="review-card">
+                <div class="stars">
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                </div>
+                <p>"Korzystam regularnie z poczty kwiatowej. 
+                    Dostawa zawsze na czas, a bukiety wyglądają na żywo jeszcze lepiej niż na zdjęciach. 
+                    Pełen profesjonalizm."</p>
+                <span class="client-name">- Patrycja K.</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- 5. STOPKA I KONTAKT -->
+    <footer id="kontakt">
+        <div class="container footer-content">
+                <div class="contact-info">
+                   <h2>Zamówienia i Kontakt</h2>
+                  <p>Zadzwoń, aby zamówić bukiet lub omówić dekorację.</p>
+    
+                   <a href="tel:508588122" class="phone-link">
+                      <i data-lucide="phone"></i> 508 588 122
+                   </a>
+                    <p class="hours">
+                        <i data-lucide="clock"></i>
+                        <span>Pn-Sob: 9:00 - 17:00</span>
+                    </p>
+                  <p class="address">
+                     <i data-lucide="map-pin"></i> Aleja Grunwaldzka 2B, 82-300 Elbląg
+                    </p>
+                </div>
+            
+            <!-- Mapa Google -->
+            <div class="map-container">
+                
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2336.4876959659555!2d19.409252076647913!3d54.153724072534416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fd4d8bf9a236b9%3A0xd1189319ee312dbe!2sKwiaciarnia%20W%20bukiet%20ci%C4%99te!5e0!3m2!1sen!2spl!4v1771782634348!5m2!1sen!2spl" 
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Kwiaciarnia "W bukiet cięte" | Realizacja: Szymon Szturo</p>
+    </footer>
+<script>
+    lucide.createIcons();
+</script>
+</body>
+</html>
